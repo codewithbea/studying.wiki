@@ -1,0 +1,2 @@
+**Welcome to the studying wiki!**
+_There is not original projects in the repositores on this GitHub_, because I am a **beginner**. Therefore, my "projects" will be my exercises that I get from courses and Bootcamps. I hope in the future produce more copyrights projects and applications. And that's it! I expect on day be more active and helpful in the forum and in the community!
